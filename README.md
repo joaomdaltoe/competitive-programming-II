@@ -9,6 +9,7 @@ Most solutions are written in C++ and organized by topic.
 - `adhoc/` — logic and sorting solutions
 - `data-structures` — solutions using: classes, vectors, binary trees, stacks, queues and hashmaps
 - `backtracking` — solutions using backtracking/recursive algorithms
+- `divide and conquer` — solutions using divide and conquer algorithms
 
 ## Goals
 
